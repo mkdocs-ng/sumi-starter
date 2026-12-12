@@ -1,3 +1,3 @@
 # MkDocs NG and the Sumi theme. Pin exact versions here for reproducible builds.
-mkdocs-ng>=1.11.2    # one mkdocs.yml for all languages
-mkdocs-sumi>=0.4.1   # comments, feedback, footer links and versions in mkdocs.yml
+mkdocs-ng>=1.11.4    # one mkdocs.yml for all languages
+mkdocs-sumi>=0.6.1   # comments, feedback, footer links and versions in mkdocs.yml
